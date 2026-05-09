@@ -11,8 +11,14 @@ class UserData:
     # Некорректный пароль: меньше 6 символов
     INVALID_PASSWORD = '12345'
 
+    # Домены для почты
+    DOMAINS = ['yandex.ru', 'mail.ru']
+
 
 def generate_email():
     # Генерация уникального email для регистрации
+    cohort_number = random.randint(1, 99)
     random_number = random.randint(100, 999)
-    return f'vladimir_baulin_45_{random_number}@yandex.ru'
+    domain = random.choice(UserData.DOMAINS)
+    
+    return f'vladimir_baulin_{cohort_number}_{random_number}@{domain}'

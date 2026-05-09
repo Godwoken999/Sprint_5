@@ -23,7 +23,7 @@ class HeaderLocators:
     # Логотип Stellar Burgers в шапке сайта
     STELLAR_BURGERS_LOGO = (
         By.XPATH,
-        "//*[local-name()='svg' and @width='290' and @height='50']/parent::a"
+        "//a[@href='/' and .//*[local-name()='svg'] and not(.//p)]"
     )
 
 
